@@ -1,0 +1,2 @@
+a = "Patil"
+print(a)
